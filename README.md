@@ -1,44 +1,26 @@
 # CampusPulse
 
-A smart student platform for academic planning, peer learning, skill development and placement preparation.
+A student learning and activity platform for Viswam Engineering College.
 
-Designed as a separate project for students of **Viswam Engineering College**.
+## Updated activity quiz
+- Three topic-based quizzes: Web Development, Placement Readiness, and Digital Safety.
+- 20 multiple-choice questions in each quiz, with a mix of intermediate and challenging concepts.
+- Students enter their name and college roll number before starting.
+- Automatic scoring; 16/20 (80%) is required to pass.
+- Passed students can download a personalized PNG certificate with activity, score, date and a unique certificate ID.
 
-## Features
-
-- Student dashboard with a quick overview
+## Other features
+- Responsive student dashboard
 - Study planner with add-and-complete tasks
-- Peer learning and study-circle information
-- Skill development progress indicators
 - Placement preparation checklist
-- Responsive layout for desktop and mobile
 
-## Project files
+## Run
+Open `index.html` in a modern browser, or publish the repository with GitHub Pages.
 
-- `index.html` — page structure and content
-- `styles.css` — responsive design and styling
-- `app.js` — date display and interactive study planner
+## Certificate status and verification
+The downloadable certificate is a **CampusPulse completion certificate** generated in the visitor's browser. It is not an official Viswam Engineering College certificate, academic credit, or independently verified credential. The unique ID is printed on the certificate but is not checked against a central register. For official/independently verifiable certificates, the college must authorize issuance and the project needs a secure backend, authenticated student records, server-side score storage, and a public certificate-verification page.
 
-## Run locally
-
-1. Download or clone this repository.
-2. Open `index.html` in a modern web browser.
-3. Add study tasks in the Study Planner and mark them complete.
-
-No build tools or dependencies are required.
-
-## Publish with GitHub Pages
-
-1. Open the repository on GitHub.
-2. Go to **Settings → Pages**.
-3. Under **Build and deployment**, choose **Deploy from a branch**.
-4. Select the `main` branch and `/ (root)` folder, then save.
-5. Wait for GitHub Pages to publish the site.
-
-## Customization
-
-Update the sample dashboard values and contact email in `index.html` to match your campus. The current skill progress and dashboard figures are illustrative sample data.
-
-## License
-
-No license has been added. All rights are reserved by the project owner unless a license is added later.
+## Files
+- `index.html` — page structure
+- `styles.css` — responsive styles
+- `app.js` — quiz logic, scoring, study planner and certificate generation
